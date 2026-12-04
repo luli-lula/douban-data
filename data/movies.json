@@ -1,5 +1,65 @@
 [
   {
+    "title": "你能看到一切",
+    "id": "38643086",
+    "status": "done",
+    "rating": "4",
+    "poster_url": "https://cdn.jsdelivr.net/gh/luli-lula/douban-data@main/images/movies/38643086.jpg",
+    "douban_url": "https://movie.douban.com/subject/38643086/",
+    "mark_date": "2026-11-28",
+    "comment": "",
+    "tags": "",
+    "genres": [
+      "纪录片",
+      "犯罪"
+    ],
+    "year": "2026",
+    "directors": [
+      "内森·菲尔德",
+      "兰斯·奥本海姆"
+    ]
+  },
+  {
+    "title": "峡湾",
+    "year": "2026",
+    "rating": "unrated",
+    "status": "mark",
+    "directors": [
+      "克里斯蒂安·蒙吉"
+    ],
+    "genres": [
+      "剧情",
+      "惊悚"
+    ],
+    "poster_url": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935830446.jpg",
+    "douban_url": "https://movie.douban.com/subject/37168181/",
+    "mark_date": "2026-11-28",
+    "comment": "",
+    "tags": "",
+    "id": "37168181"
+  },
+  {
+    "title": "黑球",
+    "year": "2026",
+    "rating": "unrated",
+    "status": "mark",
+    "directors": [
+      "哈维尔·安布罗希",
+      "哈维尔·卡尔沃"
+    ],
+    "genres": [
+      "剧情",
+      "同性",
+      "历史"
+    ],
+    "poster_url": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936994837.jpg",
+    "douban_url": "https://movie.douban.com/subject/37215318/",
+    "mark_date": "2026-11-28",
+    "comment": "",
+    "tags": "",
+    "id": "37215318"
+  },
+  {
     "title": "库比蒂诺",
     "year": "2026",
     "rating": "unrated",
@@ -93,26 +153,6 @@
     "year": "2025",
     "directors": [
       "乔纳坦·埃茨勒"
-    ]
-  },
-  {
-    "title": "你能看到一切",
-    "id": "38643086",
-    "status": "mark",
-    "rating": "unrated",
-    "poster_url": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936729175.jpg",
-    "douban_url": "https://movie.douban.com/subject/38643086/",
-    "mark_date": "2026-10-22",
-    "comment": "",
-    "tags": "",
-    "genres": [
-      "纪录片",
-      "犯罪"
-    ],
-    "year": "2026",
-    "directors": [
-      "内森·菲尔德",
-      "兰斯·奥本海姆"
     ]
   },
   {
