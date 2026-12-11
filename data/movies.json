@@ -1,5 +1,62 @@
 [
   {
+    "title": "奥德赛",
+    "id": "36808876",
+    "status": "done",
+    "rating": "3",
+    "poster_url": "https://cdn.jsdelivr.net/gh/luli-lula/douban-data@main/images/movies/36808876.jpg",
+    "douban_url": "https://movie.douban.com/subject/36808876/",
+    "mark_date": "2026-12-04",
+    "comment": "",
+    "tags": "",
+    "genres": [
+      "动作",
+      "历史",
+      "奇幻"
+    ],
+    "year": "2026",
+    "directors": [
+      "克里斯托弗·诺兰"
+    ]
+  },
+  {
+    "title": "流人 第六季",
+    "id": "36689816",
+    "status": "done",
+    "rating": "unrated",
+    "poster_url": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935061677.jpg",
+    "douban_url": "https://movie.douban.com/subject/36689816/",
+    "mark_date": "2026-12-04",
+    "comment": "",
+    "tags": "",
+    "genres": [
+      "剧情",
+      "惊悚"
+    ],
+    "year": "2026",
+    "directors": [
+      "亚当·兰道"
+    ]
+  },
+  {
+    "title": "后会友期",
+    "year": "2026",
+    "rating": "2",
+    "status": "done",
+    "directors": [
+      "赵文海"
+    ],
+    "genres": [
+      "真人秀"
+    ],
+    "poster_url": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936933522.jpg",
+    "douban_url": "https://movie.douban.com/subject/37100984/",
+    "mark_date": "2026-12-04",
+    "comment": "",
+    "tags": "",
+    "id": "37100984"
+  },
+  {
     "title": "你能看到一切",
     "id": "38643086",
     "status": "done",
@@ -193,26 +250,6 @@
     "year": "2026",
     "directors": [
       "兰斯·奥本海姆"
-    ]
-  },
-  {
-    "title": "奥德赛",
-    "id": "36808876",
-    "status": "mark",
-    "rating": "unrated",
-    "poster_url": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2933569626.jpg",
-    "douban_url": "https://movie.douban.com/subject/36808876/",
-    "mark_date": "2026-10-20",
-    "comment": "",
-    "tags": "",
-    "genres": [
-      "动作",
-      "历史",
-      "奇幻"
-    ],
-    "year": "2026",
-    "directors": [
-      "克里斯托弗·诺兰"
     ]
   },
   {
@@ -549,25 +586,6 @@
     "year": "2026",
     "directors": [
       "丽贝卡·加特沃德"
-    ]
-  },
-  {
-    "title": "流人 第六季",
-    "id": "36689816",
-    "status": "mark",
-    "rating": "unrated",
-    "poster_url": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935061677.jpg",
-    "douban_url": "https://movie.douban.com/subject/36689816/",
-    "mark_date": "2026-10-03",
-    "comment": "",
-    "tags": "",
-    "genres": [
-      "剧情",
-      "惊悚"
-    ],
-    "year": "2026",
-    "directors": [
-      "亚当·兰道"
     ]
   },
   {

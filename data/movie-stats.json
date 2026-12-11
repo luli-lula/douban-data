@@ -1,19 +1,19 @@
 {
-  "total": 2806,
-  "new_this_run": 2,
-  "last_update": "2026-12-04T01:06:45.873Z",
+  "total": 2807,
+  "new_this_run": 1,
+  "last_update": "2026-12-11T01:04:52.787Z",
   "user_id": "59715677",
   "rating_distribution": {
     "1": 39,
-    "2": 247,
-    "3": 795,
+    "2": 248,
+    "3": 796,
     "4": 556,
     "5": 309,
-    "unrated": 860
+    "unrated": 859
   },
   "status_distribution": {
-    "done": 2796,
-    "mark": 9,
+    "done": 2799,
+    "mark": 7,
     "doing": 1
   }
 }
